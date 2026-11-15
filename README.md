@@ -73,3 +73,7 @@ The example is minimal on purpose. For real use, wire these up. Details for Game
 
 **Is there an SDK I should install first?**  
 No. `src/infrai.ts` hits `pdf.generate` over plain HTTP, so setup is `npx tsx` plus one env var. For a game receipt email, that's the whole dependency list.
+
+## Further reading
+
+- [Course Enrollment Email Rate Limit Errors — 429 Retries Without False Suppression](docs/course-enrollment-email-rate-limit-errors-429-ret-29oop8.md)
